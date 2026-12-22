@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#0b1220"><title>WORLD WAR: GLOBAL EMPIRE</title><link rel="stylesheet" href="./assets/css/style.css"></head>
+<body><div class="stars"></div><main id="app">
+<section id="language" class="screen center"><div class="emblem">✦</div><p class="eyebrow">WORLD WAR</p><h1>GLOBAL EMPIRE</h1><p class="muted">زبان خود را انتخاب کنید / Choose your language</p><div class="language-buttons"><button data-lang="fa">🇮🇷 فارسی</button><button data-lang="en">🇬🇧 English</button></div></section>
+<section id="game" class="hidden">
+<header><div><div class="eyebrow">WORLD WAR</div><strong>GLOBAL EMPIRE</strong></div><button id="langToggle" class="ghost">FA / EN</button></header>
+<div class="hero"><div><p class="eyebrow" data-i18n="season">فصل اول · نظم نوین</p><h2 data-i18n="headline">سرنوشت جهان در دستان توست</h2><p class="muted" data-i18n="subhead">کشورت را انتخاب کن، اقتصاد بساز و وارد تاریخ شو.</p></div><div class="orb">🌐</div></div>
+<div class="stats"><article><span data-i18n="players">فرماندهان</span><b>۰ / ۵۰</b></article><article><span data-i18n="countries">کشورهای آزاد</span><b id="freeCount">—</b></article><article><span data-i18n="worldClock">ساعت جهان</span><b id="clock">--:--</b></article></div>
+<section class="panel"><div class="panel-head"><div><p class="eyebrow" data-i18n="mapLabel">نقشه راهبردی</p><h3 data-i18n="chooseCountry">کشور خود را انتخاب کنید</h3></div><input id="search" placeholder="جستجوی کشور..." /></div><div id="mapWrap"><div id="map" aria-label="World map"></div></div><p class="hint" data-i18n="mapHint">برای مشاهده اطلاعات، روی کشور موردنظر بزنید.</p></section>
+<section class="panel country-panel"><div id="countryInfo"><div class="empty">🌍 <span data-i18n="selectHint">هنوز کشوری انتخاب نشده است</span></div></div><button id="claim" disabled data-i18n="claim">انتخاب این کشور</button></section>
+<footer>WORLD WAR: GLOBAL EMPIRE <span>•</span> v0.1.0</footer>
+</section></main>
+<div id="tutorial" class="tutorial-backdrop hidden"><div class="tutorial-card">
+ <div class="art" id="tutorialArt">🌍</div><p class="eyebrow" id="tutorialKicker">راهنمای فرمانده</p>
+ <h2 id="tutorialTitle">به بازی خوش آمدی!</h2><p id="tutorialText"></p><div class="stepdots" id="stepdots"></div>
+ <div class="tutorial-actions"><button class="ghost" id="tutorialSkip">رد کردن</button><button id="tutorialNext">بعدی</button></div>
+</div></div>
+<div id="toast" role="status"></div><script src="https://telegram.org/js/telegram-web-app.js"></script><script src="./assets/js/app.js"></script></body></html>
